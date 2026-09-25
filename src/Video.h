@@ -22,6 +22,10 @@ typedef struct _ENC_VIDEO_HEADER {
 #define FLAG_EOF 0x2
 #define FLAG_SOF 0x4
 
+// PyroWave record framing (vibeshine): this packet's frame data starts with a record.
+// Carried in NV_VIDEO_PACKET.reserved (upstream's extraFlags).
+#define NV_VIDEO_PACKET_EXTRA_FLAG_PYROWAVE_RECORD_START 0x80
+
 typedef struct _NV_VIDEO_PACKET {
     uint32_t streamPacketIndex;
     uint32_t frameIndex;
