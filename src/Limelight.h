@@ -885,6 +885,10 @@ int LiSendHighResHScrollEvent(short scrollAmount);
 // This function returns a time in milliseconds with an implementation-defined epoch.
 uint64_t LiGetMillis(void);
 
+// This function returns a time in microseconds with an implementation-defined epoch.
+// It should only ever be compared with the return value from a previous call to itself.
+uint64_t LiGetMicroseconds(void);
+
 // PyroWave only. Called on the video receive thread with the RTP timestamp of a
 // frame whose final FEC block is still incomplete. Return the latest
 // LiGetMicroseconds() time at which that frame can finish reassembly and still
