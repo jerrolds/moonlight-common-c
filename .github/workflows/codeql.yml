@@ -8,8 +8,6 @@ on:
   pull_request:
     branches:
       - master
-  schedule:
-    - cron: '43 20 * * 3'
 
 jobs:
   analyze:
